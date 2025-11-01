@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378409728805",
+    "project_id": "app-doctruyen-221e3",
+    "storage_bucket": "app-doctruyen-221e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378409728805:android:d6365d0b7a10dee168b8cc",
+        "android_client_info": {
+          "package_name": "com.example.app_doctruyen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBepiQM_SpwjqmB_7gjuypKuKQW40-m85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
